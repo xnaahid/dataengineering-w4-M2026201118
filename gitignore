@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+trips_*/
+zones_*.csv
+lake_*/
+output_*/
+spark-warehouse/
+*.parquet
+.ipynb_checkpoints/
